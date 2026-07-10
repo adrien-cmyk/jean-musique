@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Médias — Jean Darbellay</title>
+<meta name="description" content="Vidéos et photos de Jean Darbellay en concert et en performance au piano.">
+<link rel="canonical" href="https://jeandarbellay.ch/medias.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="medias">
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand__mark">JD</span>
+    <span>Jean Darbellay<small>Pianiste</small></span>
+  </a>
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="index.html" data-nav="accueil">Accueil</a>
+    <a href="a-propos.html" data-nav="apropos">À propos</a>
+    <a href="agenda.html" data-nav="agenda">Agenda</a>
+    <a href="audios.html" data-nav="audios">Audios</a>
+    <a href="medias.html" data-nav="medias">Médias</a>
+    <a href="index.html#contact" class="nav-cta">Réservez-moi</a>
+  </nav>
+</header>
+
+<main style="padding-top:6rem">
+  <!-- ===================== VIDÉOS ===================== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="reveal" style="max-width:44rem">
+        <p class="eyebrow">En images</p>
+        <h1 class="title"><em>Vidéos</em></h1>
+        <p class="lead">Extraits de concerts, jams et performances.</p>
+      </div>
+      <div class="cats reveal" id="video-cats" style="margin-top:2.4rem"></div>
+    </div>
+  </section>
+
+  <!-- ===================== PHOTOS ===================== -->
+  <section class="section" style="border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="reveal" style="max-width:44rem">
+        <p class="eyebrow">Galerie</p>
+        <h2 class="title"><em>Photos</em></h2>
+        <p class="lead">Moments capturés lors des concerts et événements.</p>
+      </div>
+      <div class="reveal" id="photo-galleries" style="margin-top:2.4rem"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer__row">
+    <div class="footer__brand">Jean Darbellay</div>
+    <div class="footer__copy">© <span data-year></span> Jean Darbellay — Tous droits réservés</div>
+    <div class="socials" data-socials></div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lb" id="lightbox" role="dialog" aria-label="Photo agrandie">
+  <button class="lb__close" aria-label="Fermer">✕</button>
+  <button class="lb__nav lb__nav--prev" aria-label="Précédente">‹</button>
+  <img src="" alt="">
+  <button class="lb__nav lb__nav--next" aria-label="Suivante">›</button>
+</div>
+
+<script src="assets/js/content.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
